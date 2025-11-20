@@ -1,0 +1,14 @@
+C:\Users\kiril\source\repos\NinethHW\HWTumkov\bin\Debug\net8.0\HWTumkov.exe
+C:\Users\kiril\source\repos\NinethHW\HWTumkov\bin\Debug\net8.0\HWTumkov.deps.json
+C:\Users\kiril\source\repos\NinethHW\HWTumkov\bin\Debug\net8.0\HWTumkov.runtimeconfig.json
+C:\Users\kiril\source\repos\NinethHW\HWTumkov\bin\Debug\net8.0\HWTumkov.dll
+C:\Users\kiril\source\repos\NinethHW\HWTumkov\bin\Debug\net8.0\HWTumkov.pdb
+C:\Users\kiril\source\repos\NinethHW\HWTumkov\obj\Debug\net8.0\HWTumkov.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kiril\source\repos\NinethHW\HWTumkov\obj\Debug\net8.0\HWTumkov.AssemblyInfoInputs.cache
+C:\Users\kiril\source\repos\NinethHW\HWTumkov\obj\Debug\net8.0\HWTumkov.AssemblyInfo.cs
+C:\Users\kiril\source\repos\NinethHW\HWTumkov\obj\Debug\net8.0\HWTumkov.csproj.CoreCompileInputs.cache
+C:\Users\kiril\source\repos\NinethHW\HWTumkov\obj\Debug\net8.0\HWTumkov.dll
+C:\Users\kiril\source\repos\NinethHW\HWTumkov\obj\Debug\net8.0\refint\HWTumkov.dll
+C:\Users\kiril\source\repos\NinethHW\HWTumkov\obj\Debug\net8.0\HWTumkov.pdb
+C:\Users\kiril\source\repos\NinethHW\HWTumkov\obj\Debug\net8.0\HWTumkov.genruntimeconfig.cache
+C:\Users\kiril\source\repos\NinethHW\HWTumkov\obj\Debug\net8.0\ref\HWTumkov.dll

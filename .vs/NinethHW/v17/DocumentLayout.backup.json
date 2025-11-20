@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kiril\\source\\repos\\NinethHW\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{61688809-61D0-4D4F-BC10-DA9EC9FF56E4}|HWLatypova\\HWLatypova.csproj|c:\\users\\kiril\\source\\repos\\ninethhw\\hwlatypova\\show\\bigrace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61688809-61D0-4D4F-BC10-DA9EC9FF56E4}|HWLatypova\\HWLatypova.csproj|solutionrelative:hwlatypova\\show\\bigrace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61688809-61D0-4D4F-BC10-DA9EC9FF56E4}|HWLatypova\\HWLatypova.csproj|c:\\users\\kiril\\source\\repos\\ninethhw\\hwlatypova\\game\\slide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61688809-61D0-4D4F-BC10-DA9EC9FF56E4}|HWLatypova\\HWLatypova.csproj|solutionrelative:hwlatypova\\game\\slide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61688809-61D0-4D4F-BC10-DA9EC9FF56E4}|HWLatypova\\HWLatypova.csproj|c:\\users\\kiril\\source\\repos\\ninethhw\\hwlatypova\\game\\secretgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61688809-61D0-4D4F-BC10-DA9EC9FF56E4}|HWLatypova\\HWLatypova.csproj|solutionrelative:hwlatypova\\game\\secretgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61688809-61D0-4D4F-BC10-DA9EC9FF56E4}|HWLatypova\\HWLatypova.csproj|c:\\users\\kiril\\source\\repos\\ninethhw\\hwlatypova\\game\\sea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61688809-61D0-4D4F-BC10-DA9EC9FF56E4}|HWLatypova\\HWLatypova.csproj|solutionrelative:hwlatypova\\game\\sea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61688809-61D0-4D4F-BC10-DA9EC9FF56E4}|HWLatypova\\HWLatypova.csproj|c:\\users\\kiril\\source\\repos\\ninethhw\\hwlatypova\\game\\postmans.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61688809-61D0-4D4F-BC10-DA9EC9FF56E4}|HWLatypova\\HWLatypova.csproj|solutionrelative:hwlatypova\\game\\postmans.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61688809-61D0-4D4F-BC10-DA9EC9FF56E4}|HWLatypova\\HWLatypova.csproj|c:\\users\\kiril\\source\\repos\\ninethhw\\hwlatypova\\game\\mousetrap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61688809-61D0-4D4F-BC10-DA9EC9FF56E4}|HWLatypova\\HWLatypova.csproj|solutionrelative:hwlatypova\\game\\mousetrap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61688809-61D0-4D4F-BC10-DA9EC9FF56E4}|HWLatypova\\HWLatypova.csproj|c:\\users\\kiril\\source\\repos\\ninethhw\\hwlatypova\\game\\fishing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61688809-61D0-4D4F-BC10-DA9EC9FF56E4}|HWLatypova\\HWLatypova.csproj|solutionrelative:hwlatypova\\game\\fishing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61688809-61D0-4D4F-BC10-DA9EC9FF56E4}|HWLatypova\\HWLatypova.csproj|c:\\users\\kiril\\source\\repos\\ninethhw\\hwlatypova\\game\\beach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61688809-61D0-4D4F-BC10-DA9EC9FF56E4}|HWLatypova\\HWLatypova.csproj|solutionrelative:hwlatypova\\game\\beach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61688809-61D0-4D4F-BC10-DA9EC9FF56E4}|HWLatypova\\HWLatypova.csproj|c:\\users\\kiril\\source\\repos\\ninethhw\\hwlatypova\\game\\gametemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61688809-61D0-4D4F-BC10-DA9EC9FF56E4}|HWLatypova\\HWLatypova.csproj|solutionrelative:hwlatypova\\game\\gametemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61688809-61D0-4D4F-BC10-DA9EC9FF56E4}|HWLatypova\\HWLatypova.csproj|c:\\users\\kiril\\source\\repos\\ninethhw\\hwlatypova\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61688809-61D0-4D4F-BC10-DA9EC9FF56E4}|HWLatypova\\HWLatypova.csproj|solutionrelative:hwlatypova\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61688809-61D0-4D4F-BC10-DA9EC9FF56E4}|HWLatypova\\HWLatypova.csproj|c:\\users\\kiril\\source\\repos\\ninethhw\\hwlatypova\\team\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61688809-61D0-4D4F-BC10-DA9EC9FF56E4}|HWLatypova\\HWLatypova.csproj|solutionrelative:hwlatypova\\team\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61688809-61D0-4D4F-BC10-DA9EC9FF56E4}|HWLatypova\\HWLatypova.csproj|c:\\users\\kiril\\source\\repos\\ninethhw\\hwlatypova\\team\\country.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61688809-61D0-4D4F-BC10-DA9EC9FF56E4}|HWLatypova\\HWLatypova.csproj|solutionrelative:hwlatypova\\team\\country.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Beach.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\source\\repos\\NinethHW\\HWLatypova\\Game\\Beach.cs",
+              "RelativeDocumentMoniker": "HWLatypova\\Game\\Beach.cs",
+              "ToolTip": "C:\\Users\\kiril\\source\\repos\\NinethHW\\HWLatypova\\Game\\Beach.cs",
+              "RelativeToolTip": "HWLatypova\\Game\\Beach.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T17:11:24.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Fishing.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\source\\repos\\NinethHW\\HWLatypova\\Game\\Fishing.cs",
+              "RelativeDocumentMoniker": "HWLatypova\\Game\\Fishing.cs",
+              "ToolTip": "C:\\Users\\kiril\\source\\repos\\NinethHW\\HWLatypova\\Game\\Fishing.cs",
+              "RelativeToolTip": "HWLatypova\\Game\\Fishing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T17:13:37.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Mousetrap.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\source\\repos\\NinethHW\\HWLatypova\\Game\\Mousetrap.cs",
+              "RelativeDocumentMoniker": "HWLatypova\\Game\\Mousetrap.cs",
+              "ToolTip": "C:\\Users\\kiril\\source\\repos\\NinethHW\\HWLatypova\\Game\\Mousetrap.cs",
+              "RelativeToolTip": "HWLatypova\\Game\\Mousetrap.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T17:13:12.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Postmans.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\source\\repos\\NinethHW\\HWLatypova\\Game\\Postmans.cs",
+              "RelativeDocumentMoniker": "HWLatypova\\Game\\Postmans.cs",
+              "ToolTip": "C:\\Users\\kiril\\source\\repos\\NinethHW\\HWLatypova\\Game\\Postmans.cs",
+              "RelativeToolTip": "HWLatypova\\Game\\Postmans.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T17:11:44.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Sea.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\source\\repos\\NinethHW\\HWLatypova\\Game\\Sea.cs",
+              "RelativeDocumentMoniker": "HWLatypova\\Game\\Sea.cs",
+              "ToolTip": "C:\\Users\\kiril\\source\\repos\\NinethHW\\HWLatypova\\Game\\Sea.cs",
+              "RelativeToolTip": "HWLatypova\\Game\\Sea.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T17:12:46.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SecretGame.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\source\\repos\\NinethHW\\HWLatypova\\Game\\SecretGame.cs",
+              "RelativeDocumentMoniker": "HWLatypova\\Game\\SecretGame.cs",
+              "ToolTip": "C:\\Users\\kiril\\source\\repos\\NinethHW\\HWLatypova\\Game\\SecretGame.cs",
+              "RelativeToolTip": "HWLatypova\\Game\\SecretGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T17:16:38.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Slide.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\source\\repos\\NinethHW\\HWLatypova\\Game\\Slide.cs",
+              "RelativeDocumentMoniker": "HWLatypova\\Game\\Slide.cs",
+              "ToolTip": "C:\\Users\\kiril\\source\\repos\\NinethHW\\HWLatypova\\Game\\Slide.cs",
+              "RelativeToolTip": "HWLatypova\\Game\\Slide.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAQAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T17:12:03.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BigRace.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\source\\repos\\NinethHW\\HWLatypova\\Show\\BigRace.cs",
+              "RelativeDocumentMoniker": "HWLatypova\\Show\\BigRace.cs",
+              "ToolTip": "C:\\Users\\kiril\\source\\repos\\NinethHW\\HWLatypova\\Show\\BigRace.cs*",
+              "RelativeToolTip": "HWLatypova\\Show\\BigRace.cs*",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwBUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T17:42:16.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GameTemplate.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\source\\repos\\NinethHW\\HWLatypova\\Game\\GameTemplate.cs",
+              "RelativeDocumentMoniker": "HWLatypova\\Game\\GameTemplate.cs",
+              "ToolTip": "C:\\Users\\kiril\\source\\repos\\NinethHW\\HWLatypova\\Game\\GameTemplate.cs",
+              "RelativeToolTip": "HWLatypova\\Game\\GameTemplate.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAUwAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T17:02:56.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\source\\repos\\NinethHW\\HWLatypova\\Program.cs",
+              "RelativeDocumentMoniker": "HWLatypova\\Program.cs",
+              "ToolTip": "C:\\Users\\kiril\\source\\repos\\NinethHW\\HWLatypova\\Program.cs",
+              "RelativeToolTip": "HWLatypova\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T17:33:41.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Team.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\source\\repos\\NinethHW\\HWLatypova\\Team\\Team.cs",
+              "RelativeDocumentMoniker": "HWLatypova\\Team\\Team.cs",
+              "ToolTip": "C:\\Users\\kiril\\source\\repos\\NinethHW\\HWLatypova\\Team\\Team.cs",
+              "RelativeToolTip": "HWLatypova\\Team\\Team.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T16:50:28.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Country.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\source\\repos\\NinethHW\\HWLatypova\\Team\\Country.cs",
+              "RelativeDocumentMoniker": "HWLatypova\\Team\\Country.cs",
+              "ToolTip": "C:\\Users\\kiril\\source\\repos\\NinethHW\\HWLatypova\\Team\\Country.cs",
+              "RelativeToolTip": "HWLatypova\\Team\\Country.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T16:52:57.927Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
